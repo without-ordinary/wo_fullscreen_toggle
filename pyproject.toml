@@ -1,0 +1,18 @@
+[project]
+name = "wo_fullscreen_toggle"
+version = "1.0"
+description = "Adds a button to the ComfyUI menu to toggle full screen. That's literally it."
+authors = [{name = "Without Ordinary", email = "without-ordinary@users.noreply.github.com"}]
+readme = "README.md"
+license = {text = "WTFPL"}
+classifiers = []
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/without-ordinary/wo_fullscreen_toggle"
+
+[tool.comfy]
+PublisherId = "without-ordinary"
+DisplayName = "WO Full Screen Toggle"
+Icon = "https://raw.githubusercontent.com/without-ordinary/wo_fullscreen_toggle/refs/heads/master/icon.png"
+
